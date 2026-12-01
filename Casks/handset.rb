@@ -1,6 +1,6 @@
 cask "handset" do
-  version "0.16.0"
-  sha256 "669ba1e7c6ba4503d619ea2a58015554ef1e2c1ea2b1f91ba63ddb88cb6c551e"
+  version "0.17.0"
+  sha256 "3d3e55c62f32f1d9c0e1b8f321acf8fe2bcaff5a08581bfd959a0fe279f54f52"
 
   url "https://github.com/davidamunga/handset/releases/download/v#{version}/Handset-#{version}-macos.zip"
   name "Handset"
